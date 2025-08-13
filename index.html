@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+    <link rel="stylesheet" href="stile.css">
+</head>
+<body>
+    <nav class="navbar bg-dark ">
+        <div class="container-fluid">
+            <a class="navbar-brand text-white" href="#">Software Inc.</a>
+            <button class="navbar-toggler bg-white" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNavbar" aria-controls="offcanvasNavbar" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="offcanvas offcanvas-end" tabindex="-1" id="offcanvasNavbar" aria-labelledby="offcanvasNavbarLabel">
+                <div class="offcanvas-header">
+                    <h5 class="offcanvas-title" id="offcanvasNavbarLabel">Offcanvas</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+                </div>
+                <div class="offcanvas-body">
+                    <ul class="navbar-nav justify-content-end flex-grow-1 pe-3">
+                        <li class="nav-item">
+                            <a class="nav-link active" aria-current="page" href="#">Inicio</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#">Menu</a>
+                        </li>
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                Nosotros
+                            </a>
+                            <ul class="dropdown-menu">
+                                <li><a class="dropdown-item" href="#">Acción</a></li>
+                                <li><a class="dropdown-item" href="#">Otra acción</a></li>
+                                <li>
+                                    <hr class="dropdown-divider">
+                                </li>
+                                <li><a class="dropdown-item" href="#">Algo más aquí</a></li>
+                            </ul>
+                        </li>
+                    </ul>
+                    <form class="d-flex mt-3" role="search">
+                        <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search"/>
+                        <button class="btn btn-outline-success" type="submit">Buscar</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- acordeon -->
+
+    <div class="d-flex justify-content-evenly mt-4">
+        <div class="accordion accordion-flush col-3" id="accordionFlushExample">
+
+            <div class="accordion-item">
+                <h2 class="accordion-header">
+                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapseOne" aria-expanded="false" aria-controls="flush-collapseOne">
+                        ¿Qué servicios ofrece la empresa de software?
+                    </button>
+                </h2>
+                <div id="flush-collapseOne" class="accordion-collapse show" data-bs-parent="#accordionFlushExample">
+                    <div class="accordion-body">
+                        Nuestra empresa ofrece desarrollo web, aplicaciones móviles, consultoría tecnológica, mantenimiento de sistemas y soluciones a medida para empresas.
+                    </div>
+                </div>
+            </div>
+
+            <div class="accordion-item">
+                <h2 class="accordion-header">
+                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapseTwo" aria-expanded="false" aria-controls="flush-collapseTwo">
+                        ¿Cómo puedo solicitar un presupuesto?
+                    </button>
+                </h2>
+                <div id="flush-collapseTwo" class="accordion-collapse collapse" data-bs-parent="#accordionFlushExample">
+                    <div class="accordion-body">
+                        Puede solicitar un presupuesto contactándonos a través del formulario de contacto, por correo electrónico o llamando a nuestro número de atención.
+                    </div>
+                </div>
+            </div>
+
+            <div class="accordion-item">
+                <h2 class="accordion-header">
+                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapseThree" aria-expanded="false" aria-controls="flush-collapseThree">
+                        ¿Trabajan con empresas de cualquier tamaño?
+                    </button>
+                </h2>
+                <div id="flush-collapseThree" class="accordion-collapse collapse" data-bs-parent="#accordionFlushExample">
+                    <div class="accordion-body">
+                        Sí, colaboramos tanto con pequeñas y medianas empresas como con grandes corporaciones, adaptando nuestras soluciones a cada necesidad.
+                    </div>
+                </div>
+            </div>
+
+            <div class="accordion-item">
+                <h2 class="accordion-header">
+                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapseFour" aria-expanded="false" aria-controls="flush-collapseFour">
+                        ¿Qué tecnologías utilizan en sus proyectos?
+                    </button>
+                </h2>
+                <div id="flush-collapseFour" class="accordion-collapse collapse" data-bs-parent="#accordionFlushExample">
+                    <div class="accordion-body">
+                        Utilizamos tecnologías modernas como JavaScript, Python, Java, .NET, frameworks de frontend y backend, así como servicios en la nube.
+                    </div>
+                </div>
+            </div>
+
+            <div class="accordion-item">
+                <h2 class="accordion-header">
+                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapseFive" aria-expanded="false" aria-controls="flush-collapseFive">
+                        ¿Ofrecen soporte y mantenimiento después de entregar el proyecto?
+                    </button>
+                </h2>
+                <div id="flush-collapseFive" class="accordion-collapse collapse" data-bs-parent="#accordionFlushExample">
+                    <div class="accordion-body">
+                        Sí, brindamos soporte técnico y mantenimiento para asegurar el correcto funcionamiento y actualización de las soluciones entregadas.
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+<div class="container">
+    <div class="row justify-content-center">
+        <div class="col-12 text-center mb-5">
+            <span class="custom-badge text-white mb-3 d-inline-block">Nuestros Servicios</span>
+            <h2 class="display-5 fw-bold mb-3">Ofrecemos</h2>
+            <p class="text-muted">Descubra nuestra gama de servicios profesionales adaptados a sus necesidades</p>
+        </div>
+    </div>
+    <div class="row g-4">
+        <div class="col-md-4">
+            <div class="service-card h-100 p-4">
+                <div class="icon-wrapper mb-4">
+                    <svg width="32" height="32" fill="white" viewBox="0 0 16 16" class="bi bi-laptop">
+                        <path
+                            d="M13.5 3a.5.5 0 0 1 .5.5V11H2V3.5a.5.5 0 0 1 .5-.5h11zm-11-1A1.5 1.5 0 0 0 1 3.5V12h14V3.5A1.5 1.5 0 0 0 13.5 2h-11zM0 12.5h16a1.5 1.5 0 0 1-1.5 1.5h-13A1.5 1.5 0 0 1 0 12.5z" />
+                    </svg>
+                </div>
+                <h4 class="service-title text-center mb-3">Web Development</h4>
+                <p class="service-text text-center mb-0">Cree sitios web impactantes y responsivos adaptados a la visión y los objetivos únicos de su marca.</p>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="service-card h-100 p-4">
+                <div class="icon-wrapper mb-4">
+                    <svg width="32" height="32" fill="white" viewBox="0 0 16 16" class="bi bi-phone">
+                        <path
+                            d="M11 1a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V2a1 1 0 0 1 1-1h6zM5 0a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h6a2 2 0 0 0 2-2V2a2 2 0 0 0-2-2H5z" />
+                        <path d="M8 14a1 1 0 1 0 0-2 1 1 0 0 0 0 2z" />
+                    </svg>
+                </div>
+                <h4 class="service-title text-center mb-3">Mobile Apps</h4>
+                <p class="service-text text-center mb-0">Cree aplicaciones móviles potentes que atraigan a los usuarios y generen resultados.</p>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="service-card h-100 p-4">
+                <div class="icon-wrapper mb-4">
+                    <svg width="32" height="32" fill="white" viewBox="0 0 16 16" class="bi bi-graph-up">
+                        <path
+                            d="M0 0h1v15h15v1H0V0Zm14.817 3.113a.5.5 0 0 1 .07.704l-4.5 5.5a.5.5 0 0 1-.74.037L7.06 6.767l-3.656 5.027a.5.5 0 0 1-.808-.588l4-5.5a.5.5 0 0 1 .758-.06l2.609 2.61 4.15-5.073a.5.5 0 0 1 .704-.07Z" />
+                    </svg>
+                </div>
+                <h4 class="service-title text-center mb-3">Analytics</h4>
+                <p class="service-text text-center mb-0">Transforme sus datos en información útil con nuestras soluciones de análisis avanzadas.</p>
+            </div>
+        </div>
+    </div>
+</div>
+    </div>
+
+<!-- equipo -->
+ 
+<section class="py-5">
+    <div class="container">
+        <!-- Section Header -->
+        <div class="row text-center mb-5">
+            <div class="col-12">
+                <h2 class="section-title">Conoce a Nuestro Equipo</h2>
+                <p class="text-muted">Profesionales dedicados que trabajan juntos para lograr la excelencia</p>
+            </div>
+        </div>
+
+        <!-- Team Members -->
+        <div class="row g-4">
+            <!-- Team Member 1 -->
+            <div class="col-lg-3 col-md-6">
+                <div class="team-member text-center p-4">
+                    <img src="https://randomuser.me/api/portraits/women/64.jpg" alt="Team Member 1" class="mb-4 shadow">
+                    <h5 class="mb-1">Sarah Johnson</h5>
+                    <p class="text-muted mb-3">CEO & Founder</p>
+                    <p class="small mb-3">Liderando la visión y estrategia de nuestra empresa con más de 15 años de experiencia.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Team Member 2 -->
+            <div class="col-lg-3 col-md-6">
+                <div class="team-member text-center p-4">
+                    <img src="https://randomuser.me/api/portraits/men/64.jpg" alt="Team Member 2" class="mb-4 shadow">
+                    <h5 class="mb-1">Michael Chen</h5>
+                    <p class="text-muted mb-3">Tech Lead</p>
+                    <p class="small mb-3">Impulsando la innovación y la excelencia técnica en todos nuestros proyectos.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#"><i class="fab fa-github"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Team Member 3 -->
+            <div class="col-lg-3 col-md-6">
+                <div class="team-member text-center p-4">
+                    <img src="https://randomuser.me/api/portraits/women/12.jpg" alt="Team Member 3" class="mb-4 shadow">
+                    <h5 class="mb-1">Emily Martinez</h5>
+                    <p class="text-muted mb-3">Design Director</p>
+                    <p class="small mb-3">Creando diseños hermosos e intuitivos que los usuarios adoran.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#"><i class="fab fa-dribbble"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Team Member 4 -->
+            <div class="col-lg-3 col-md-6">
+                <div class="team-member text-center p-4">
+                    <img src="https://randomuser.me/api/portraits/men/4.jpg" alt="Team Member 4" class="mb-4 shadow">
+                    <h5 class="mb-1">David Wilson</h5>
+                    <p class="text-muted mb-3">Marketing Manager</p>
+                    <p class="small mb-3">Desarrollando estrategias que conecten nuestra marca con las audiencias.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+
+<!-- Contact Section -->
+<section class="container py-5" id="contact">
+  <h2 class="text-center mb-5">Contacto</h2>
+  
+  <div class="row g-4">
+    <!-- Form -->
+    <div class="col-lg-6">
+      <form>
+        <div class="mb-3">
+          <label for="name" class="form-label">Nombre</label>
+          <input type="text" class="form-control" id="name" placeholder="">
+        </div>
+        <div class="mb-3">
+          <label for="email" class="form-label">Email</label>
+          <input type="email" class="form-control" id="email" placeholder="">
+        </div>
+        <div class="mb-3">
+          <label for="message" class="form-label">Desarrollo</label>
+          <textarea class="form-control" id="message" rows="5" placeholder=""></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary">Contactar</button>
+      </form>
+    </div>
+
+    <!-- Google Maps -->
+    <div class="col-lg-6">
+      <div class="ratio ratio-4x3">
+        <iframe
+          src="https://www.google.com/maps?q=7.1270541,-73.112791&hl=es&z=14&output=embed"
+          width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+      </div>
+    </div>
+  </div>
+
+  <!-- Horizontal Contact Info -->
+  <div class="row text-center mt-5 gy-4">
+    <div class="col-md-3 col-6">
+      <i class="bi bi-telephone-fill fs-4 text-primary"></i>
+      <p class="mb-0">+57 818 939 333 657</p>
+    </div>
+    <div class="col-md-3 col-6">
+      <i class="bi bi-envelope-fill fs-4 text-primary"></i>
+      <p class="mb-0">info@example.com</p>
+    </div>
+    <div class="col-md-3 col-6">
+      <i class="bi bi-instagram fs-4 text-primary"></i>
+      <p class="mb-0">@SoftwareInc</p>
+    </div>
+    <div class="col-md-3 col-6">
+      <i class="bi bi-facebook fs-4 text-primary"></i>
+      <p class="mb-0">Facebook</p>
+    </div>
+  </div>
+</section>
+
+    <!-- footer -->
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js" integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q" crossorigin="anonymous"></script>
+    <script src="main.js"></script>
+</body>
+</html>
